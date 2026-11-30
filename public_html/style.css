@@ -51,15 +51,6 @@ body {
     border-radius: 20px;
 }
 
-table {
-    border: 1px solid;
-    margin-left: auto;
-    margin-right: auto;
-    color: white;
-    padding-right: 250px;
-    padding-left: 250px
-}
-
 p {
     color:white;
 }
