@@ -23,7 +23,7 @@ else:
     ylesanne = params.get("ylesanne", ["web1"])[0]
     lipp = params.get("lipp", [""])[0]
     aeg = int(params.get("aeg", [0])[0]) # kui kaua ylesanne võttis (ms)
-    juba_lahendatud = bool(params.get("juba_lahendatud", [True])[0]) # kui kaua ylesanne võttis (ms)
+    juba_lahendatud = params.get("juba_lahendatud", ["true"])[0] == "true"
 
     ANDMED = Path(__file__).resolve().parent.parent.parent / "andmed"
     
