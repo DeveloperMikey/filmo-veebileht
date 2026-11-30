@@ -21,8 +21,7 @@ nupp.addEventListener("click", async () => {
       localStorage.setItem(`${ylesanne}-id`, r.id);
     }
 
-    vastus.innerHTML =
-      'Tubli töö! <a href="../index.html">Tagasi avalehele</a>';
+    vastus.innerHTML = 'Tubli töö! <a href="../">Tagasi avalehele</a>';
   } else {
     vastus.innerHTML = "Vale vastus. Proovi uuesti";
   }
